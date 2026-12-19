@@ -1,1 +1,107 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+        "fileHash": "sha256-37f4b139656e629ddf5984ed57a6c70bdc7ba954544902500bbf5eba47ef0e13",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Seyfo60/pevek-eklentileri",
+        "fileSize": 291579,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Seyfo60"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "FullHDFilmizlesene",
+        "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
+        "name": "FullHDFilmizlesene"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-17b6e8e0bfab3c00b2ebd7f04efe7702aeca23eb16808049e193787e15e38976",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Seyfo60/pevek-eklentileri",
+        "fileSize": 291409,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Seyfo60"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Hdfilmcehennemi",
+        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-ef93afec1ad5059d770a48c09f2f8f7cfaf7f9ceb2ca87821bcd590558f625f5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Seyfo60/pevek-eklentileri",
+        "fileSize": 291415,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Seyfo60"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Hdfilmcehennemi2",
+        "description": "Hdfilmcehennemi 2 (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/Hdfilmcehennemi2.cs3",
+        "name": "Hdfilmcehennemi2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-2bcd1c1c7d2d3297d0ea0fe8ab3f93758c3dff4161766fd929c216a3e10b0f67",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Seyfo60/pevek-eklentileri",
+        "fileSize": 291390,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Seyfo60"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "HdfilmPaket",
+        "description": "1 siteli paket: Hdfilmcehennemi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/HdfilmPaket.cs3",
+        "name": "HdfilmPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-c55b416767ddc85b89ee5d25c45b614ae8f22f0a833c468966ecf44542c07246",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Seyfo60/pevek-eklentileri",
+        "fileSize": 291284,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Seyfo60"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "HdPaket",
+        "description": "1 siteli paket: Hdfilmcehennemi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Seyfo60/pevek-eklentileri/builds/HdPaket.cs3",
+        "name": "HdPaket"
+    }
+]
